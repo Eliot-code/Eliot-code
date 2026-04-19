@@ -416,6 +416,130 @@
 
 <br>
 
+<!-- ═══════════════════ GITHUB ACHIEVEMENTS ═══════════════════ -->
+
+<h2 align="center">
+  <img src="https://img.shields.io/badge/🏅-GITHUB_ACHIEVEMENTS-C9283E?style=for-the-badge" />
+</h2>
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Eliot-code&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=10&margin-h=10&title=MultipleLang,Commits,Repositories,Stars,Followers,PullRequest,Issues,Reviews" width="95%" alt="GitHub Trophies" />
+</div>
+
+<br>
+
+<div align="center">
+  <h3>🎖️ Insignias del Perfil de GitHub</h3>
+  <sub>Catálogo completo de achievements oficiales y progreso hacia cada uno</sub>
+</div>
+
+<br>
+
+<div align="center">
+  <table border="0" cellpadding="10" cellspacing="0">
+    <tr>
+      <td align="center" width="20%">
+        <img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" width="80" /><br>
+        <b>Pull Shark</b><br>
+        <sub>Mergear 2/16/128/1024 PRs</sub><br>
+        <img src="https://img.shields.io/badge/BRONZE→GOLD-C9283E?style=flat-square" />
+      </td>
+      <td align="center" width="20%">
+        <img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" width="80" /><br>
+        <b>YOLO</b><br>
+        <sub>Mergear un PR sin review</sub><br>
+        <img src="https://img.shields.io/badge/SINGLE_TIER-C9283E?style=flat-square" />
+      </td>
+      <td align="center" width="20%">
+        <img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" width="80" /><br>
+        <b>Quickdraw</b><br>
+        <sub>Cerrar issue/PR en < 5min</sub><br>
+        <img src="https://img.shields.io/badge/SINGLE_TIER-C9283E?style=flat-square" />
+      </td>
+      <td align="center" width="20%">
+        <img src="https://github.githubassets.com/images/modules/profile/achievements/pair-extraordinaire-default.png" width="80" /><br>
+        <b>Pair Extraordinaire</b><br>
+        <sub>Co-authored commits (1/10/24/48)</sub><br>
+        <img src="https://img.shields.io/badge/BRONZE→GOLD-C9283E?style=flat-square" />
+      </td>
+      <td align="center" width="20%">
+        <img src="https://github.githubassets.com/images/modules/profile/achievements/galaxy-brain-default.png" width="80" /><br>
+        <b>Galaxy Brain</b><br>
+        <sub>Answered Discussions (2/8/16/32)</sub><br>
+        <img src="https://img.shields.io/badge/BRONZE→GOLD-C9283E?style=flat-square" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <img src="https://github.githubassets.com/images/modules/profile/achievements/starstruck-default.png" width="80" /><br>
+        <b>Starstruck</b><br>
+        <sub>Repo con 16/128/512/4096 ⭐</sub><br>
+        <img src="https://img.shields.io/badge/BRONZE→GOLD-C9283E?style=flat-square" />
+      </td>
+      <td align="center">
+        <img src="https://github.githubassets.com/images/modules/profile/achievements/public-sponsor-default.png" width="80" /><br>
+        <b>Public Sponsor</b><br>
+        <sub>Patrocinar open source</sub><br>
+        <img src="https://img.shields.io/badge/SINGLE_TIER-C9283E?style=flat-square" />
+      </td>
+      <td align="center">
+        <img src="https://github.githubassets.com/images/modules/profile/achievements/heart-on-your-sleeve-default.png" width="80" /><br>
+        <b>Heart On Your Sleeve</b><br>
+        <sub>Reaccionar con emoji</sub><br>
+        <img src="https://img.shields.io/badge/SINGLE_TIER-C9283E?style=flat-square" />
+      </td>
+      <td align="center">
+        <img src="https://github.githubassets.com/images/modules/profile/achievements/open-sourcerer-default.png" width="80" /><br>
+        <b>Open Sourcerer</b><br>
+        <sub>PRs merged en repos públicos</sub><br>
+        <img src="https://img.shields.io/badge/SINGLE_TIER-C9283E?style=flat-square" />
+      </td>
+      <td align="center">
+        <img src="https://github.githubassets.com/images/modules/profile/achievements/arctic-code-vault-contributor-default.png" width="80" /><br>
+        <b>Arctic Code Vault</b><br>
+        <sub>Contribución archivada 2020</sub><br>
+        <img src="https://img.shields.io/badge/LEGACY-6E7681?style=flat-square" />
+      </td>
+    </tr>
+  </table>
+</div>
+
+<br>
+
+<div align="center">
+
+### 📋 Guía Estratégica para Obtener TODAS las Insignias
+
+```
+╔══════════════════════════════════════════════════════════════════════╗
+║  INSIGNIA              │ OBJETIVO        │ ESTRATEGIA                ║
+╠════════════════════════╪═════════════════╪═══════════════════════════╣
+║  🦈 Pull Shark         │ Merge 1024 PRs  │ Abrir PRs en tus repos    ║
+║  🎯 YOLO               │ 1 merge sin RR  │ Auto-merge en repo propio ║
+║  ⚡ Quickdraw           │ Close < 5 min   │ Crear y cerrar issue      ║
+║  👥 Pair Extraordinaire│ 48 co-authors   │ Commits con Co-authored-by║
+║  🧠 Galaxy Brain       │ 32 respuestas   │ Responder Discussions     ║
+║  ⭐ Starstruck          │ 4096 stars      │ Construir proyectos top   ║
+║  💖 Public Sponsor     │ 1 sponsorship   │ GitHub Sponsors $1+       ║
+║  ❤️  Heart On Sleeve    │ 1 reacción      │ Reaccionar con emoji      ║
+║  🔮 Open Sourcerer     │ PRs en público  │ Contribuir a OSS          ║
+╚══════════════════════════════════════════════════════════════════════╝
+```
+
+</div>
+
+<br>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/🎯-TIERS-C9283E?style=flat-square" />
+  <img src="https://img.shields.io/badge/🥉_BRONZE-CD7F32?style=flat-square" />
+  <img src="https://img.shields.io/badge/🥈_SILVER-C0C0C0?style=flat-square" />
+  <img src="https://img.shields.io/badge/🥇_GOLD-FFD700?style=flat-square" />
+  <img src="https://img.shields.io/badge/💎_PLATINUM-E5E4E2?style=flat-square" />
+</div>
+
+<br>
+
 <!-- ═══════════════════ KNOWLEDGE DOMAINS ═══════════════════ -->
 
 <h2 align="center">
